@@ -14,9 +14,11 @@ curl -fsSL https://github.com/h-jennings/fettle-releases/releases/latest/downloa
 
 Then start Claude Code in a project with a UI and type `/fettle`. In a session that's already open, run `/reload-plugins` first.
 
-**To update,** run the same line again.
+**To update,** run `fettle update`, or the same line again. Windows that are already open show **Reopen to update**.
 
-**To uninstall,** delete `~/.claude/skills/fettle` and `~/.local/bin/fettle`. Your reviews and sign-ins are in `~/.fettle`, so delete that too if you don't want them.
+**To uninstall,** run `fettle uninstall`. It closes Fettle and keeps your reviews and sign-ins in `~/.fettle`. To delete those too, add `--all`.
+
+If your terminal can't find `fettle`, use `~/.claude/skills/fettle/bin/fettle` instead.
 
 ## Good to know
 

@@ -4,6 +4,8 @@ Work on UI in the browser, with the agent that builds it.
 
 Fettle opens your running app in a window with review tools around it. Leave notes on the page, ask for an audit, compare before and after, and accept or reject each fix. Claude Code does the work, and the results show up in the same window. It works with any framework and adds nothing to your app.
 
+Fettle also looks after your design rules. It drafts a `DESIGN.md` from what your UI already does, checks pages against it, and helps you fix or remove rules that don't hold up.
+
 ## Install
 
 You need [Claude Code](https://claude.com/claude-code), and Chrome, Edge, Brave or Chromium, on macOS or Linux. Paste this into a terminal:
